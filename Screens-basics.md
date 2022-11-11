@@ -42,5 +42,12 @@ If your game has more than one screen, the "link" icon (![image](https://user-im
 
 ![image](https://user-images.githubusercontent.com/1508585/201395811-b433e89b-1fe6-4a49-a3af-ef77b69e46a8.png)
 
+The right-most icon (![image](https://user-images.githubusercontent.com/1508585/201396295-7bdad5d7-81e0-4817-80c4-c036b031a6a0.png)) is for advanced users: it'll turn screen content into pure HTML. It's useful only if you want **a full customisation** of your screen content. Any HTML code is authorized here! 
+**Please note that if you enable the HTML mode, you can't turn it back.**
+
+![image](https://user-images.githubusercontent.com/1508585/201396580-f4dd3f49-a674-4ecf-85cd-39f138172754.png)
+
+![image](https://user-images.githubusercontent.com/1508585/201396723-df34647f-4300-4def-8003-ce87be7bbffe.png)
+
 
 
