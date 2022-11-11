@@ -14,6 +14,11 @@ The two main ways to add screens are:
 
 1. By clicking the "plus" icon on the left of the app bar  
 ![image](https://user-images.githubusercontent.com/1508585/201348531-a1a9ab39-1ec7-4ed9-8b9b-705918da9c5c.png)
-2. Or by **double**-clicking on the main board of the app
+2. Or by **double**-clicking anywhere on the main board of the app
 
+When you want to create a new screen, a dialog appears asking you for the screen name:
+
+![image](https://user-images.githubusercontent.com/1508585/201349672-f174011d-c907-478e-a203-215469fb29d3.png)
+
+**Please note that each screen name must be uniq in your game!** You can't create a screen with an already-existed name.
 
