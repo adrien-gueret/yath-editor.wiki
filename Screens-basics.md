@@ -22,3 +22,12 @@ When you want to create a new screen, a dialog appears asking you for the screen
 
 **Please note that each screen name must be uniq in your game!** You can't create a screen with an already-existed name.
 
+## Edit a screen
+
+From the main board, click on the gear icon (![image](https://user-images.githubusercontent.com/1508585/201350864-7e04fc89-810a-4412-8421-6cc13c9f91b4.png)) of the screen you want to edit to open its configuration dialog.
+
+**When a new screen is created, you are automatically redirected to this dialog.**
+
+![image](https://user-images.githubusercontent.com/1508585/201350351-927f4cec-ac1a-4064-9491-7903aeda35bd.png)
+
+
