@@ -24,10 +24,23 @@ When you want to create a new screen, a dialog appears asking you for the screen
 
 ## Edit a screen
 
+![image](https://user-images.githubusercontent.com/1508585/201350351-927f4cec-ac1a-4064-9491-7903aeda35bd.png)
+
 From the main board, click on the gear icon (![image](https://user-images.githubusercontent.com/1508585/201350864-7e04fc89-810a-4412-8421-6cc13c9f91b4.png)) of the screen you want to edit to open its configuration dialog.
 
 **When a new screen is created, you are automatically redirected to this dialog.**
 
-![image](https://user-images.githubusercontent.com/1508585/201350351-927f4cec-ac1a-4064-9491-7903aeda35bd.png)
+The dialog allows you to edit everything related to the current screen.
+
+### Screen content
+
+![image](https://user-images.githubusercontent.com/1508585/201394801-9023c378-fe3f-47be-a254-f3bce39ee603.png)
+
+Screen content is what your readers will read. Within the field, you can format your text by applying bold, italic or underline styles.
+
+If your game has more than one screen, the "link" icon (![image](https://user-images.githubusercontent.com/1508585/201395867-234d83e9-5e8d-4d01-bd6c-754158b841bd.png)) appears. Select the text you want to make clickable and click on this icon. Another dialog will then open, and you'll be able to select the target screen of the link.
+
+![image](https://user-images.githubusercontent.com/1508585/201395811-b433e89b-1fe6-4a49-a3af-ef77b69e46a8.png)
+
 
 
