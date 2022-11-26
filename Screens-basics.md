@@ -94,3 +94,5 @@ For your players, links created this way will appear below the screen content:
 #### Link directly inside screen content
 
 If your game has more than one screen, the "link" icon (![image](https://user-images.githubusercontent.com/1508585/201395867-234d83e9-5e8d-4d01-bd6c-754158b841bd.png)) appears inside the content toolbar. Select the text you want to make clickable and click on this icon. Another dialog will then open, and you'll be able to select the target screen of the link.
+
+![image](https://user-images.githubusercontent.com/1508585/204093392-90ba9b12-3dce-4b7c-9167-5f523e510332.png)
