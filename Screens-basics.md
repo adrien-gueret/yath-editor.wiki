@@ -67,7 +67,7 @@ Alternative content can be formatted with the same features than the main screen
 
 #### Display an alternative content
 
-By default, only the main screen content will be rendered to your players. In order to render an alternative content, you have to go under the "Logic" tab (![image](https://user-images.githubusercontent.com/1508585/204092470-5e9aa03b-94f1-43dc-9e63-485a003f954e.png)).
+By default, only the main screen content will be rendered to your players. In order to render an alternative content instead, you have to go under the "Logic" tab (![image](https://user-images.githubusercontent.com/1508585/204092470-5e9aa03b-94f1-43dc-9e63-485a003f954e.png)).
 
 Here, you can configure a logic rule to render an alternative content according to some conditions of your choices:
 
