@@ -72,3 +72,20 @@ By default, only the main screen content will be rendered to your players. In or
 Here, you can configure a logic rule to render an alternative content according to some conditions of your choices:
 
 ![image](https://user-images.githubusercontent.com/1508585/204092549-9002bf6f-8dc5-41b4-9e89-6242361024ef.png)
+
+### Links
+
+In order to navigate through the screens of your story, your players will have to click on links.
+
+The easiest way to create a link is by clicking on the "Add link" button on the bottom of the screen dialog:
+
+![image](https://user-images.githubusercontent.com/1508585/204093103-dac66976-a04f-4787-9d2a-400689bd8f67.png)
+
+You then can add a label to your link and set its target:
+
+![image](https://user-images.githubusercontent.com/1508585/204093161-ccfcb239-4482-4955-a568-0ee2662ce3b7.png)
+
+For your players, links created this way will appear below the screen content:
+
+![image](https://user-images.githubusercontent.com/1508585/204093224-c83cf4d2-4248-4b08-a88b-8e0e4b3968f0.png)
+
