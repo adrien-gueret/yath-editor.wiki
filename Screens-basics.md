@@ -38,7 +38,7 @@ The dialog allows you to edit everything related to the current screen.
 
 Screen content is what your readers will read. Within the field, you can format your text by applying bold, italic or underline styles.
 
-If your game has more than one screen, the "link" icon (![image](https://user-images.githubusercontent.com/1508585/201395867-234d83e9-5e8d-4d01-bd6c-754158b841bd.png)) appears. Select the text you want to make clickable and click on this icon. Another dialog will then open, and you'll be able to select the target screen of the link.
+The "link" icon (![image](https://user-images.githubusercontent.com/1508585/201395867-234d83e9-5e8d-4d01-bd6c-754158b841bd.png)) allows to create link to another screen. Select the text you want to make clickable and click on this icon. Another dialog will then open, and you'll be able to select the target screen of the link.
 
 ![image](https://user-images.githubusercontent.com/1508585/201395811-b433e89b-1fe6-4a49-a3af-ef77b69e46a8.png)
 
@@ -93,6 +93,6 @@ For your players, links created this way will appear below the screen content:
 
 #### Link directly inside screen content
 
-If your game has more than one screen, the "link" icon (![image](https://user-images.githubusercontent.com/1508585/201395867-234d83e9-5e8d-4d01-bd6c-754158b841bd.png)) appears inside the content toolbar. Select the text you want to make clickable and click on this icon. Another dialog will then open, and you'll be able to select the target screen of the link.
+The "link" icon below screen content (![image](https://user-images.githubusercontent.com/1508585/201395867-234d83e9-5e8d-4d01-bd6c-754158b841bd.png)) also allows to create link. Select the text you want to make clickable and click on this icon. Another dialog will then open, and you'll be able to select the target screen of the link.
 
 ![image](https://user-images.githubusercontent.com/1508585/204093392-90ba9b12-3dce-4b7c-9167-5f523e510332.png)
