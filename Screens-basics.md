@@ -64,3 +64,11 @@ You can add alternative content to your screen just below the "screen content" s
 ![image](https://user-images.githubusercontent.com/1508585/204084467-c8a068af-d70d-4d95-b3a3-6f907ab66c96.png)
 
 Alternative content can be formatted with the same features than the main screen content: you can apply bold, italic, add links or write pure HTML.
+
+#### Display an alternative content
+
+By default, only the main screen content will be rendered to your players. In order to render an alternative content, you have to go under the "Logic" tab (![image](https://user-images.githubusercontent.com/1508585/204092470-5e9aa03b-94f1-43dc-9e63-485a003f954e.png)).
+
+Here, you can configure a logic rule to render an alternative content according to some conditions of your choices:
+
+![image](https://user-images.githubusercontent.com/1508585/204092549-9002bf6f-8dc5-41b4-9e89-6242361024ef.png)
