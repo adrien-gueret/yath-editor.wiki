@@ -49,5 +49,18 @@ The right-most icon (![image](https://user-images.githubusercontent.com/1508585/
 
 ![image](https://user-images.githubusercontent.com/1508585/201396723-df34647f-4300-4def-8003-ce87be7bbffe.png)
 
+### Alternative screen contents
 
+#### What's an alternative content?
 
+You may want to have multiple screens with exact same links but with a slightly different content. Let's say for example you want to change a bit the text if the players has already seens it.
+
+You can do it with alternative content!
+
+#### Add an alternative content
+
+You can add alternative content to your screen just below the "screen content" section:
+
+![image](https://user-images.githubusercontent.com/1508585/204084467-c8a068af-d70d-4d95-b3a3-6f907ab66c96.png)
+
+Alternative content can be formatted with the same features than the main screen content: you can apply bold, italic, add links or write pure HTML.
