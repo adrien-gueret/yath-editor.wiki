@@ -77,6 +77,8 @@ Here, you can configure a logic rule to render an alternative content according 
 
 In order to navigate through the screens of your story, your players will have to click on links.
 
+#### Basic links
+
 The easiest way to create a link is by clicking on the "Add link" button on the bottom of the screen dialog:
 
 ![image](https://user-images.githubusercontent.com/1508585/204093103-dac66976-a04f-4787-9d2a-400689bd8f67.png)
@@ -89,3 +91,6 @@ For your players, links created this way will appear below the screen content:
 
 ![image](https://user-images.githubusercontent.com/1508585/204093224-c83cf4d2-4248-4b08-a88b-8e0e4b3968f0.png)
 
+#### Link directly inside screen content
+
+If your game has more than one screen, the "link" icon (![image](https://user-images.githubusercontent.com/1508585/201395867-234d83e9-5e8d-4d01-bd6c-754158b841bd.png)) appears inside the content toolbar. Select the text you want to make clickable and click on this icon. Another dialog will then open, and you'll be able to select the target screen of the link.
